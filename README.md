@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Samuel Kasongo 👋
 
-<!--
-**samuelmashika/samuelmashika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Master's Student passionate about Security Operations, Linux Administration and Network Security.
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SOC Operations
+- SIEM Technologies
+- Vulnerability Assessment
+- Linux Administration
+- Python Automation
+- Network Security
+
+## Current Projects
+
+- Wazuh SIEM Monitoring Lab
+- Apache Vulnerability Assessment with Nessus
+
+## Technologies
+
+- Linux
+- Python
+- Bash
+- Wazuh
+- Nessus
+- Apache
+- TCP/IP
+
+## Goals
+
+- Develop SOC Analyst skills
+- Strengthen Linux administration expertise
+- Build practical cybersecurity projects
+- Progress toward security leadership roles
+
+## Contact
+
+- GitHub: github.com/samuelmashika
